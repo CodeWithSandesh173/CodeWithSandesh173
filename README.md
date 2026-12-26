@@ -16,7 +16,7 @@
 
 🌐 Connect With Me
 
-<p align="left"> <a href="https://sandesh.top" target="_blank"> <img src="https://img.shields.io/badge/Website-Visit-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" /> </a> <a href="https://instagram.com/thesandeshbhandari" target="_blank"> <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /> </a> <a href="mailto:support@sandesh.top"> <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" /> </a> </p>
+<p align="left"> <a href="https://codewithsandesh.com" target="_blank"> <img src="https://img.shields.io/badge/Website-Visit-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" /> </a> <a href="https://instagram.com/thesandeshbhandari" target="_blank"> <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /> </a> <a href="mailto:sandesh@codewithsandesh.com"> <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" /> </a> </p>
 
 💡 Developer Mindset
 "Great things are done by a series of small things brought together."
